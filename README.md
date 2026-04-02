@@ -57,7 +57,7 @@ The following **supervised learning classification algorithms** were implemented
 - Support Vector Classifier (SVC)
 - Random Forest Classifier
 
-All algorithms are selected strictly based on the syllabus.
+
 
 ---
 
