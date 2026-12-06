@@ -11,6 +11,11 @@ import { errorHandler } from './middleware/error.middleware.js';
 const app = express();
 const PORT = process.env.PORT || 8000;
 
+// Vercel forwards the client address through its reverse proxy.
+if (process.env.VERCEL === '1') {
+  app.set('trust proxy', 1);
+}
+
 // Security middleware
 app.use(helmet());
 
