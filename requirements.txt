@@ -1,2 +1,10 @@
-# Vercel installs this file for the root ML service.
--r ml-service/requirements.txt
+# Vercel's Python dependency parser requires this manifest to be self-contained.
+# Keep these runtime versions aligned with ml-service/requirements.txt.
+flask==3.1.1
+flask-cors==6.0.5
+scikit-learn==1.8.0
+numpy==2.4.3
+scipy==1.17.1
+nltk==3.9.2
+python-dotenv==1.2.4
+requests==2.34.2
