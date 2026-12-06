@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "flask",
+  "buildCommand": "python build_ml.py",
+  "functions": {
+    "wsgi.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend/**,backend/**,**/node_modules/**,**/__pycache__/**,**/*.ipynb,spam.csv,**/*.md,**/*.bat,**/*.log}"
+    }
+  }
+}

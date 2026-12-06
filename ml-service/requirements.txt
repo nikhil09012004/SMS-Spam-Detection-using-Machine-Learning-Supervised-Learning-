@@ -1,0 +1,9 @@
+# Match the environment used to save and verify the bundled model.
+flask==3.1.1
+flask-cors==6.0.5
+scikit-learn==1.8.0
+numpy==2.4.3
+scipy==1.17.1
+nltk==3.9.2
+python-dotenv==1.2.4
+requests==2.34.2

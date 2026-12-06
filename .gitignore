@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (IMPORTANT: For deployment, you'll need to handle these separately)
+# Option 1: Train models on server after deployment
+# Option 2: Use cloud storage (S3, Google Cloud Storage)
+# Option 3: Temporarily remove this line to include models in one deployment
+*.pkl
+!models/spam_classifier_pipeline.pkl
+!models/text_preprocessor.pkl
+nltk_data/
+.venv/
+*.joblib
+*.h5
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+!backend/package-lock.json
+!frontend/package-lock.json
+.vercel/
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+temp/

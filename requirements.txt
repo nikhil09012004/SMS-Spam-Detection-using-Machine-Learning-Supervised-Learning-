@@ -1,0 +1,2 @@
+# Vercel installs this file for the root ML service.
+-r ml-service/requirements.txt
